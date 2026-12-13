@@ -1,4 +1,6 @@
-# Panduan Penggunaan AGENTS.md
+# AGENTSRULE
+
+## Indonesia
 
 `AGENTS.md` berisi aturan kerja untuk orang atau asisten yang membantu mengerjakan proyek di folder ini. Baca file tersebut sebelum melihat atau mengubah file proyek.
 
